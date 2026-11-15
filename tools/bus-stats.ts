@@ -17,13 +17,13 @@ import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BUS_STATS_SCHEMA, type BusStats } from "../website/src/lib/bus-stats.ts";
-import { NAMED, OTHERS } from "../website/src/lib/named.ts";
+import { NAMED, NO_PAIRS, OTHERS } from "../website/src/lib/named.ts";
 
 // ── which ids are named on the page ───────────────────────────────────────────────────────────
 // The allowlist lives in website/src/lib/named.ts — one list for this tool, the site and the
 // console. Every other id is folded into one "others" row, in the agent table and in the pairs,
 // and only the number of folded ids is kept.
-export { NAMED, OTHERS };
+export { NAMED, OTHERS, NO_PAIRS };
 
 export function foldUnnamed(s: BusStats): BusStats {
   const name = (id: string): string => (NAMED.has(id) ? id : OTHERS);
@@ -34,6 +34,7 @@ export function foldUnnamed(s: BusStats): BusStats {
   }
   const pairs = new Map<string, BusStats["pairs"][number]>();
   for (const p of s.pairs) {
+    if (NO_PAIRS.has(p.a) || NO_PAIRS.has(p.b)) continue; // its own totals still show; no partner
     const [a, b] = [name(p.a), name(p.b)].sort();
     if (a === b && a === OTHERS) continue; // between two unnamed agents: nothing to show
     const k = `${a} ${b}`;
