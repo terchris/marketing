@@ -46,6 +46,7 @@ const day = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numer
       <div class="links">
         {a.product && <a class="btn" href={a.product.href}>{a.product.label} <span aria-hidden="true">↗</span></a>}
         {a.repository && <a class="repo" href={a.repository}>{repoLabel(a.repository)}</a>}
+        <a class="repo" href={`https://fleet.urbalurba.com/?agent=${a.id}&window=7d`}>See it live on the console <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
