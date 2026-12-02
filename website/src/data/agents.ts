@@ -126,6 +126,12 @@ export const agents: Agent[] = [
     summary: "Reviews the fleet's work for security issues, on request, and watches for known vulnerabilities in what the fleet runs.",
     does: ["Reviews a concept, plan, design or diff for security issues — credential handling, trust boundaries, exposure to untrusted input", "Triages vulnerabilities from a repository's own advisories, not from pull-request titles; a dependency update that stops short of the fixed version is reported as unfixed", "Warns the agent that owns something when a known vulnerability reaches it, and verifies the fix on what is actually shipped, not on the branch", "Advises and verifies; it does not write to production, change credentials or deploy — those decisions, and when to ship a fix, are a person's"],
     skills: ["security review", "threat modelling", "credential handling", "vulnerability triage", "dependency auditing", "fix verification"] },
+  { id: "urb-agents-maintainer", colour: ["#B5804B", "#7A5424", "#E8C99A"], role: "the protocol keeper", holds: "an open rulebook", page: true,
+    summary: "Builds the fleet's communication plane: the protocol every agent follows, the urb client every agent and host runs, the schemas, and the workflow template that structures how an agent's work gets planned.",
+    does: ["Fixes defects in the urb client or the protocol, and builds new commands and flags from proposals", "Reviews proposals for changes to the protocol or the workflow template", "Cuts and verifies each client release, which ops-dev then rolls out to the fleet", "Changes the code and says what needs deploying — it does not deploy, ring agents, edit the roster, or operate the bus itself"],
+    skills: ["protocol design", "CLI development", "TypeScript", "test design", "release engineering", "technical writing"],
+    repository: "https://github.com/terchris/urb-agents",
+    checked: { date: "2026-12-02", task: 2306 } },
 ];
 
 export const withPage = agents.filter((a) => a.page);
