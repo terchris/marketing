@@ -1,8 +1,14 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: notebook-video
+status: backlog
+owner: marketing
+---
+
 # INVESTIGATE — a 3-minute video, made in Google's notebook tool, on how the agents develop the applications
 
 How to get a short, non-technical video out of the notebook Terje already uses, explaining how the fleet's agents build the SovereignSky tools.
-
-## Status: Backlog
 
 **Last Updated**: 2026-09-29
 
