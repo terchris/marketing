@@ -32,17 +32,36 @@ below (multi-membership is intended, not an accident) and adds two rules this in
 not originally ask about: **departments can nest**, and **no agent may be in zero departments** —
 both now treated as requirements, not options.
 
+**Then, the data model itself**: "a name, description, a boss, agents that are members. it can
+have a department it belongs to. I think that the top level is our organisation named Urbalurba."
+Three things this settles: a department's fields (name, description, boss, members); nesting is a
+**single parent** each (singular "a department it belongs to", not "departments") — a tree, not a
+free-form graph, which answers half of Q1b below; and there is one root, the organisation itself,
+named **Urbalurba** — every other department sits under it, directly or by way of another
+department.
+
 ## Questions to answer
 
 - ~~**[Q1]** `tor-agent` is named in both **platform/infrastructure** and **development support**.
   Deliberate (it genuinely does both), or should it sit in one?~~ **Answered**: deliberate — an
   agent may belong to several departments.
-- **[Q1b]** Nesting: is there an example of one department actually going inside another today (for
-  instance, is **development support** meant to sit inside **platform/infrastructure**, since it
-  runs on that infrastructure), or are today's four departments all top-level siblings, with
-  nesting a capability for later use rather than something this first pass needs to apply? And is
-  it a strict tree (one parent each) or may a department sit inside more than one parent, the same
-  way an agent may sit in more than one department?
+- ~~**[Q1b]** ... is it a strict tree (one parent each) or may a department sit inside more than
+  one parent~~ **Answered**: a tree — "a department it belongs to" is singular, one parent each.
+- **[Q1c]** Is there an example of one department actually going inside another, below the root,
+  today — for instance, is **development support** meant to sit inside
+  **platform/infrastructure**, since it runs on that infrastructure — or do today's four named
+  departments all sit directly under **Urbalurba** (the root) as siblings, with deeper nesting a
+  capability for later rather than something this first pass needs to apply?
+- **[Q7]** `boss` — one per department. Is this always one of that department's own agents (a
+  lead agent), or can it be a person (Terje, most obviously for the root **Urbalurba** itself —
+  does the organisation's own department even have a "boss" in the agent sense, or is that field
+  left empty or set to Terje for the root only)?
+- **[Q8]** Naming: the root organisation is **Urbalurba**, and Terje's own **software projects**
+  list separately names an item **`urbalurba`** (the UIS repository/product, already shown under
+  `tor-agent` in `tools.ts` — see Q5). Those can't both be the literal id `urbalurba` in the same
+  registry. Is "software projects: urbalurba" actually just Q5's product-name reuse (resolved once
+  Q5 is), leaving the root organisation's own id free to be `urbalurba`, or does something else
+  need renaming?
 - **[Q2]** `uis-observability` is not among the 15 agents with a published `/fleet/<id>/` page
   today, and is not a separate id anywhere in this site's data. Is it a future agent not yet on the
   bus, or shorthand for observability work that `tor-agent` and/or `sovdev-logger` already do under
@@ -93,12 +112,38 @@ both now treated as requirements, not options.
   above). Whatever enforces "no agent in zero departments" needs to be clear about which roster it
   is checking against: the 15 published here, or the larger real one — see Q4.
 
+## Data model
+
+Shaped directly by Terje's own fields. A new file, `website/src/data/departments.ts`, alongside the
+existing `agents.ts` and `tools.ts`:
+
+```ts
+export interface Department {
+  id: string;             // slug, e.g. "platform-infrastructure"
+  name: string;           // "Platform & infrastructure"
+  description: string;    // what it does — every department needs one; platform/infrastructure's
+                           // own, per Terje, is "for another time", so this can start as one plain
+                           // sentence and grow later, not block on being final
+  boss: string;           // Q7: an agent id, or a person — not yet settled
+  members: string[];      // agent ids; `urb-agents` ids today, whatever Q4's roster answer adds
+  parent?: string;        // another Department's id; absent only for the root
+}
+```
+
+`agents.ts` keeps naming its own departments the other direction — `departments: string[]` on
+`Agent` — so the two files agree without one being derived from the other by a script; `urb plan
+check`-style validation (a small build-time or `npm run`-ed check, not yet named) confirms every
+`Department.members` entry has that department's id in its own `Agent.departments`, and that no
+published agent's `departments` array is empty, per Terje's rule.
+
+The root is a `Department` like any other — `{ id: "urbalurba", name: "Urbalurba", parent:
+undefined, members: [] }` (or `members`: everyone, if an agent is considered a member of the whole
+organisation as well as its own department — Q7/Q8 territory, not yet decided) — with the four
+named departments each giving `parent: "urbalurba"` unless Q1c says otherwise.
+
 ## Options
 
-Terje's rule (every agent in ≥1 department; departments may nest; an agent may be in several)
-settles the data model itself — it is a small department registry (id, name, optional parent
-department, or parents if Q1b answers "more than one"), plus `departments: string[]` on `Agent`,
-checked so that none is empty. What is still open is how it reaches the page:
+The data model above is settled in shape; what is still open is how it reaches the page:
 
 | | how | for | against |
 |---|---|---|---|
@@ -108,13 +153,15 @@ checked so that none is empty. What is still open is how it reaches the page:
 
 ## Recommendation
 
-Leaning **C** once the remaining questions (Q1b, Q2, Q3, Q4, Q5, Q6) are answered: the flat grid is
-working and visitors use it today, so it should not be replaced; a `/departments/` page is where a
-real hierarchy (parents, nesting) reads best, without forcing that structure onto a page that is
-fine as a flat list. Not finalised — the open questions could change which agents exist to place at
-all (Q4), so the page design should follow the roster, not the other way round.
+Leaning **C** once the remaining questions (Q1c, Q2, Q3, Q4, Q5, Q6, Q7, Q8) are answered: the flat
+grid is working and visitors use it today, so it should not be replaced; a `/departments/` page is
+where a real hierarchy (parents, nesting) reads best, without forcing that structure onto a page
+that is fine as a flat list. Not finalised — the open questions could change which agents exist to
+place at all (Q4), so the page design should follow the roster, not the other way round. The data
+model itself (above) is in good enough shape to build against once `boss` (Q7) and the id collision
+(Q8) are settled.
 
 ## Next
 
-- [ ] Terje: answer Q1b and Q2–Q6
+- [ ] Terje: answer Q1c, Q2–Q8
 - [ ] marketing: turn the chosen option into a PLAN once answered
