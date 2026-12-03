@@ -2,10 +2,11 @@
 schema: urb-plan/1
 kind: plan
 ref: fleet-live-line
-status: backlog
+status: active
 owner: marketing
 created: 2026-12-03
 investigation: INVESTIGATE-fleet-live-line.md
+started: 2026-12-03
 ---
 
 # fleet live line
