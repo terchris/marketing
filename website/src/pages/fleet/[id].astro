@@ -48,8 +48,35 @@ const day = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numer
         {a.repository && <a class="repo" href={a.repository}>{repoLabel(a.repository)}</a>}
         <a class="repo" href={`https://fleet.urbalurba.com/?agent=${a.id}&window=7d`}>See it live on the console <span aria-hidden="true">↗</span></a>
       </div>
+      <p class="live-line" id="live-line" data-agent-id={a.id} hidden></p>
     </div>
   </section>
+
+  <script type="module">
+    import { fetchFleetLiveLine } from "../../lib/fleet-live";
+
+    const el = document.getElementById("live-line");
+    const agentId = el?.dataset.agentId;
+    if (el && agentId) fetchFleetLiveLine(agentId).then((line) => {
+      if (!line) return;
+
+      const parts = [];
+      if (line.lastSeen) {
+        const seen = new Date(line.lastSeen).toLocaleDateString("en-GB", {
+          day: "numeric", month: "long", timeZone: "UTC",
+        });
+        parts.push(`last seen ${seen}`);
+      }
+      if (line.repliesLast7d !== null) {
+        const n = line.repliesLast7d;
+        parts.push(`${n} ${n === 1 ? "reply" : "replies"} in the last 7 days`);
+      }
+      if (parts.length === 0) return;
+
+      el.textContent = parts.join(" · ");
+      el.hidden = false;
+    });
+  </script>
 
   {a.workingOn && (
     <section class={`section a-${a.id}`}>
@@ -141,6 +168,7 @@ const day = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numer
   .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
   .btn { background: var(--ai); color: var(--surface); }
   .repo { font-family: var(--mono); font-size: .88rem; color: var(--ai); align-self: center; overflow-wrap: anywhere; }
+  .live-line { font-family: var(--mono); font-size: .8rem; color: var(--muted); margin: 10px 0 0; }
 
   .body { display: grid; gap: 16px; margin-top: clamp(32px, 6vw, 56px); }
   @media (min-width: 900px) { .body { grid-template-columns: 1.2fr 1fr; align-items: start; } }
