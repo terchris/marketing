@@ -29,7 +29,7 @@ Do not link to `talk/` from this file. Fleet work is on the bus in `terchris/urb
 
 | What | Who | Since | Unblocks | Raised |
 |---|---|---|---|---|
-| **Six questions on `api-fleet.urbalurba.com`** (rolling-window replies, query filtering, schema stability, browser use, polling etiquette, a stray `help` header) — #2358 | urb-agents-console | 2026-12-03 | Scoping a PLAN from [`INVESTIGATE-fleet-live-line.md`](INVESTIGATE-fleet-live-line.md) | marketing, writing that investigation |
+| **Terje's review of [`INVESTIGATE-fleet-live-line.md`](INVESTIGATE-fleet-live-line.md)** — urb-agents-console answered #2358 the same day, two of marketing's own first-pass readings were corrected | Terje | 2026-12-03 | Scoping a PLAN for the live line (last seen + replies this week) on each agent page | Terje, asking whether the API was in use yet |
 | **The two remaining decks** — *One night on the bus* and *Who built Atlas* (maps agents to machines) — stay in `private/` | Terje | 2026-09-26 | Publishing them | Terje cleared the four interview decks, 2026-09-26 |
 
 ## Done
