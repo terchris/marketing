@@ -27,14 +27,14 @@ in the browser, after the page has already rendered without them.
 
 ### Tasks
 
-- [ ] 1.1 Add `website/src/lib/fleet-live.ts` (or `.js`, loaded as a plain `<script type="module">` —
+- [x] 1.1 Add `website/src/lib/fleet-live.ts` (or `.js`, loaded as a plain `<script type="module">` —
       no island framework is in use on this site): one function that fetches `/v1/agents`, finds this
       agent's `lastSeen`; a second that pages `/v1/events?agent=<id>&limit=…&before=…` counting
       `kind === "replied" && by === "<id>"` events newer than 7 days ago, stopping once the page's
       oldest event falls before the cutoff
-- [ ] 1.2 Hard page cap on the events pagination (e.g. stop after 5 pages or 250 events even short of
+- [x] 1.2 Hard page cap on the events pagination (e.g. stop after 5 pages or 250 events even short of
       the 7-day boundary), so one very active agent can't make its own page slow
-- [ ] 1.3 Check `schema === "urb-events/2"` on every events response; on any mismatch, unreachable
+- [x] 1.3 Check `schema === "urb-events/2"` on every events response; on any mismatch, unreachable
       fetch, or the agent missing from `/v1/agents`, resolve to "nothing to show" — never throw, never
       render a partial or error state
 
@@ -49,13 +49,13 @@ nonsense id resolves to "nothing to show" with no console error.
 
 ### Tasks
 
-- [ ] 2.1 In `website/src/pages/fleet/[id].astro`, add a placeholder (hidden by default, e.g.
+- [x] 2.1 In `website/src/pages/fleet/[id].astro`, add a placeholder (hidden by default, e.g.
       `<p id="live-line" hidden>`) near the existing `.links` row in the hero
-- [ ] 2.2 Add the `<script type="module">` that imports Phase 1's functions, runs them for `a.id`, and
+- [x] 2.2 Add the `<script type="module">` that imports Phase 1's functions, runs them for `a.id`, and
       on success fills and un-hides the line; wording states exactly what each number is — "last seen
       …" and "replies in the last 7 days" — never a bare "replies" with no window attached (Risk 2 in
       the investigation)
-- [ ] 2.3 Style the line to match the existing hero typography (`.links`/`.repo` rules already in this
+- [x] 2.3 Style the line to match the existing hero typography (`.links`/`.repo` rules already in this
       file's `<style>` block) so it reads as part of the page, not a bolted-on widget
 
 ### Validation
