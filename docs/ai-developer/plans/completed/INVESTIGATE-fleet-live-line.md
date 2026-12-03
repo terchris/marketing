@@ -1,9 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: fleet-live-line
+status: completed
+owner: marketing
+completed: 2026-12-03
+---
+
 # INVESTIGATE — a live line on each agent's fleet page, from api-fleet.urbalurba.com
 
 Whether and how to show "last seen · replies this week" on each agent's `/fleet/<id>/` page, fetched
 from urb-agents-console's public API, given that this site is a static build with no server component.
-
-## Status: Backlog
 
 **Last Updated**: 2026-12-03
 
@@ -128,3 +135,7 @@ turn out to misbehave in practice.
 - [ ] Turn the Recommendation into a PLAN: exact wording for the line, the pagination cap for B, what
       it shows on fetch failure / missing agent / schema mismatch, and a manual check against the
       live site after shipping
+
+## How it ended
+
+closed with PLAN-fleet-live-line.md, shipped and verified live
