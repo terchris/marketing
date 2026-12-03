@@ -8,7 +8,7 @@ sidebar_position: 1
 
 # 1PRIORITY — what this agent does next
 
-**Last updated: 2026-12-03** · agent `marketing` · state **onboarded** (card and status committed by ops-dev, #1573, #1577)
+**Last updated: 2026-12-03 (evening)** · agent `marketing` · state **onboarded** (card and status committed by ops-dev, #1573, #1577)
 
 A triage view, ordered by *what each item unblocks* — not a roadmap and not a plan.
 [`index.md`](index.md) says what every backlog item **is**; this file says what to **do next**
@@ -29,11 +29,11 @@ Do not link to `talk/` from this file. Fleet work is on the bus in `terchris/urb
 
 | What | Who | Since | Unblocks | Raised |
 |---|---|---|---|---|
-| **Terje's review of [`INVESTIGATE-fleet-live-line.md`](INVESTIGATE-fleet-live-line.md)** — urb-agents-console answered #2358 the same day, two of marketing's own first-pass readings were corrected | Terje | 2026-12-03 | Scoping a PLAN for the live line (last seen + replies this week) on each agent page | Terje, asking whether the API was in use yet |
 | **The two remaining decks** — *One night on the bus* and *Who built Atlas* (maps agents to machines) — stay in `private/` | Terje | 2026-09-26 | Publishing them | Terje cleared the four interview decks, 2026-09-26 |
 
 ## Done
 
+- **A live "last seen · replies this week" line on every agent page** — from `INVESTIGATE-fleet-live-line.md`, built as [`PLAN-fleet-live-line.md`](../completed/PLAN-fleet-live-line.md): client-side reads of `api-fleet.urbalurba.com`, degrading to nothing on failure (PR #13 investigation, #15 plan, #17 implementation; checked live on marketing.urbalurba.com, 2026-12-03).
 - **The site rewritten for the talk** — plain text, true claims, and each agent's correction of what the AI wrote about it ([`PLAN-talk-rewrite.md`](../completed/PLAN-talk-rewrite.md), PR #5, 2026-09-29).
 - **Every agent an avatar and a page** — `/fleet/<id>/` for every agent, each checked by its own agent (Terje's task #1622, PR #4, 2026-09-28; urb-agents-maintainer's followed once it had a card, #1637/#2306, PR #12, 2026-12-02).
 - **The fleet console's feed has data, and a "see it live" link on every agent page** — urb-agents-console's collector went live 2026-12-02 (#2237); deep link to `fleet.urbalurba.com/?agent=<id>&window=7d` shipped same day, PR #11.

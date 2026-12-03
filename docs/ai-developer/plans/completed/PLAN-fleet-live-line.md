@@ -2,11 +2,12 @@
 schema: urb-plan/1
 kind: plan
 ref: fleet-live-line
-status: active
+status: completed
 owner: marketing
 created: 2026-12-03
 investigation: INVESTIGATE-fleet-live-line.md
 started: 2026-12-03
+completed: 2026-12-03
 ---
 
 # fleet live line
@@ -70,9 +71,9 @@ does today, with the placeholder staying hidden — no broken layout, no visible
 
 ### Tasks
 
-- [ ] 3.1 `npm run build` and `npm run typecheck`; read the built fleet pages locally
-- [ ] 3.2 Merge and watch the deploy (CI build-and-push + ArgoCD sync), per `project-marketing.md`
-- [ ] 3.3 Manual check against the live site: at least one agent with recent bus activity and one
+- [x] 3.1 `npm run build` and `npm run typecheck`; read the built fleet pages locally
+- [x] 3.2 Merge and watch the deploy (CI build-and-push + ArgoCD sync), per `project-marketing.md`
+- [x] 3.3 Manual check against the live site: at least one agent with recent bus activity and one
       agent not in the roster (or with the network blocked) to confirm the degrade path holds in
       production, not only locally
 
@@ -83,16 +84,20 @@ blocked/failed fetch leaves the page exactly as it was before this plan.
 
 ## Acceptance Criteria
 
-- [ ] `/fleet/<id>/` shows "last seen" and "replies in the last 7 days" for an agent with data,
+- [x] `/fleet/<id>/` shows "last seen" and "replies in the last 7 days" for an agent with data,
       fetched client-side, with no change to the static build or server
-- [ ] The line is absent — not broken, not a placeholder error — when `api-fleet.urbalurba.com` is
+- [x] The line is absent — not broken, not a placeholder error — when `api-fleet.urbalurba.com` is
       unreachable, the agent is missing from `/v1/agents`, or an events response's `schema` is not
       `"urb-events/2"`
-- [ ] Events pagination for the 7-day reply count is capped and cannot run away on a busy agent
-- [ ] Wording never claims a window it doesn't have (no unlabelled "replies")
-- [ ] Checked against the live site after shipping, not only the local build
+- [x] Events pagination for the 7-day reply count is capped and cannot run away on a busy agent
+- [x] Wording never claims a window it doesn't have (no unlabelled "replies")
+- [x] Checked against the live site after shipping, not only the local build
 
 ## Files to Modify
 
 - `website/src/pages/fleet/[id].astro` — placeholder, script tag, styling
 - `website/src/lib/fleet-live.ts` (new) — the two fetch/compute functions
+
+## How it ended
+
+completed
