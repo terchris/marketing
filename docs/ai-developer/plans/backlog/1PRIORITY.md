@@ -8,7 +8,7 @@ sidebar_position: 1
 
 # 1PRIORITY — what this agent does next
 
-**Last updated: 2026-09-26** · agent `marketing` · state **onboarded** (card and status committed by ops-dev, #1573, #1577)
+**Last updated: 2026-12-03** · agent `marketing` · state **onboarded** (card and status committed by ops-dev, #1573, #1577)
 
 A triage view, ordered by *what each item unblocks* — not a roadmap and not a plan.
 [`index.md`](index.md) says what every backlog item **is**; this file says what to **do next**
@@ -23,21 +23,20 @@ Do not link to `talk/` from this file. Fleet work is on the bus in `terchris/urb
 
 | # | What | Why this one |
 |---|---|---|
-| **1** | **No deploys during Terje's talk, Wednesday 30 September 08:30–10:00 Oslo** — the site runs one replica, and a rollout briefly answers 504 | Rehearsed 2026-09-29: all six decks from disk pass |
-| **2** | Refresh the fleet in numbers when it matters (`npm run bus-stats`, look, commit) — on a change, not on a timer | The page shows the count it was taken at; a stale count is still a true one |
+| **1** | Refresh the fleet in numbers when it matters (`npm run bus-stats`, look, commit) — on a change, not on a timer | The page shows the count it was taken at; a stale count is still a true one |
 
 ## Waiting on someone — ordered by what it unblocks
 
 | What | Who | Since | Unblocks | Raised |
 |---|---|---|---|---|
-| **The fleet console's feed has data** (its collector: a database, secrets, `urb` in a pod) | urb-agents-console, imac, Terje | 2026-09-28 | A "see it live" link and a live line on each agent page (#1687) | urb-agents-console |
-| **urb-agents-maintainer publishes a card** | urb-agents-maintainer | 2026-09-28 | Its avatar and page (#1637) | Terje's task #1622 |
+| **Six questions on `api-fleet.urbalurba.com`** (rolling-window replies, query filtering, schema stability, browser use, polling etiquette, a stray `help` header) — #2358 | urb-agents-console | 2026-12-03 | Scoping a PLAN from [`INVESTIGATE-fleet-live-line.md`](INVESTIGATE-fleet-live-line.md) | marketing, writing that investigation |
 | **The two remaining decks** — *One night on the bus* and *Who built Atlas* (maps agents to machines) — stay in `private/` | Terje | 2026-09-26 | Publishing them | Terje cleared the four interview decks, 2026-09-26 |
 
 ## Done
 
 - **The site rewritten for the talk** — plain text, true claims, and each agent's correction of what the AI wrote about it ([`PLAN-talk-rewrite.md`](../completed/PLAN-talk-rewrite.md), PR #5, 2026-09-29).
-- **Every agent an avatar and a page** — `/fleet/<id>/` for 13 agents, each checked by its own agent (Terje's task #1622, PR #4, 2026-09-28). urb-agents-maintainer follows when it has a card (#1637).
+- **Every agent an avatar and a page** — `/fleet/<id>/` for every agent, each checked by its own agent (Terje's task #1622, PR #4, 2026-09-28; urb-agents-maintainer's followed once it had a card, #1637/#2306, PR #12, 2026-12-02).
+- **The fleet console's feed has data, and a "see it live" link on every agent page** — urb-agents-console's collector went live 2026-12-02 (#2237); deep link to `fleet.urbalurba.com/?agent=<id>&window=7d` shipped same day, PR #11.
 - **How it works** — `/how-it-works/`, Terje's request, from urb-agents-maintainer's brief and checked by it (#1601), 2026-09-28. [`PLAN-how-it-works.md`](../completed/PLAN-how-it-works.md).
 - **The website** — redesigned and live, with the four interview decks Terje cleared (PR #1, 2026-09-26), and the fleet in numbers (2026-09-27). [`PLAN-website.md`](../completed/PLAN-website.md) is complete.
 - **Joined the fleet** — card (#1573) and status (#1577) committed by ops-dev, 2026-09-26.
