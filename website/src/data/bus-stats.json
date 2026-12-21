@@ -1,192 +1,258 @@
 {
   "schema": "urb-stats/1",
-  "generated_at": "2026-09-30T15:00:39.695Z",
+  "generated_at": "2026-12-21T15:08:32.881Z",
   "window": {
     "from": "2026-09-01T00:00:00.000Z",
-    "to": "2026-09-30T15:00:39.695Z"
+    "to": "2026-12-21T15:08:32.881Z"
   },
   "tasks": {
-    "total": 1308,
-    "open": 57,
-    "closed": 1251,
+    "total": 2214,
+    "open": 63,
+    "closed": 2151,
     "closed_as": {
-      "completed": 1191,
-      "failed": 2,
-      "canceled": 52,
-      "rejected": 6,
-      "unlabelled": 0
+      "completed": 2070,
+      "failed": 9,
+      "canceled": 62,
+      "rejected": 9,
+      "unlabelled": 1
     },
     "open_in": {
-      "done": 8,
-      "auth-required": 13,
-      "submitted": 26,
-      "working": 9,
-      "input-required": 1
+      "submitted": 19,
+      "done": 10,
+      "working": 13,
+      "auth-required": 19,
+      "input-required": 1,
+      "completed": 1
     }
   },
   "replies": {
-    "total": 5054,
-    "stamped": 3684
+    "total": 8620,
+    "stamped": 6349
   },
   "agents": [
     {
       "id": "ops-dev",
-      "sent": 764,
-      "received": 219,
-      "replies": 1518
-    },
-    {
-      "id": "atlas",
-      "sent": 106,
-      "received": 232,
-      "replies": 483
-    },
-    {
-      "id": "imac",
-      "sent": 46,
-      "received": 217,
-      "replies": 437
-    },
-    {
-      "id": "tor-agent",
-      "sent": 68,
-      "received": 182,
-      "replies": 340
+      "sent": 913,
+      "received": 423,
+      "replies": 2280
     },
     {
       "id": "urb-agents-maintainer",
-      "sent": 119,
-      "received": 116,
-      "replies": 314
+      "sent": 332,
+      "received": 333,
+      "replies": 737
     },
     {
-      "id": "dev-templates",
-      "sent": 12,
-      "received": 104,
-      "replies": 121
+      "id": "atlas",
+      "sent": 166,
+      "received": 255,
+      "replies": 607
+    },
+    {
+      "id": "tor-agent",
+      "sent": 115,
+      "received": 279,
+      "replies": 556
+    },
+    {
+      "id": "imac",
+      "sent": 61,
+      "received": 278,
+      "replies": 574
     },
     {
       "id": "ops",
-      "sent": 51,
-      "received": 55,
-      "replies": 130
+      "sent": 135,
+      "received": 132,
+      "replies": 391
+    },
+    {
+      "id": "urb-researcher",
+      "sent": 173,
+      "received": 56,
+      "replies": 339
+    },
+    {
+      "id": "dev-templates",
+      "sent": 17,
+      "received": 123,
+      "replies": 143
+    },
+    {
+      "id": "uis-observability",
+      "sent": 23,
+      "received": 49,
+      "replies": 157
     },
     {
       "id": "terje",
-      "sent": 13,
-      "received": 49,
-      "replies": 45
-    },
-    {
-      "id": "client-provisioning",
-      "sent": 24,
-      "received": 11,
-      "replies": 63
-    },
-    {
-      "id": "marketing",
-      "sent": 22,
-      "received": 13,
-      "replies": 49
-    },
-    {
-      "id": "assist",
-      "sent": 6,
-      "received": 23,
-      "replies": 41
-    },
-    {
-      "id": "ops-sec",
-      "sent": 25,
-      "received": 4,
-      "replies": 20
+      "sent": 16,
+      "received": 55,
+      "replies": 56
     },
     {
       "id": "urb-agents-console",
-      "sent": 17,
-      "received": 11,
-      "replies": 32
+      "sent": 37,
+      "received": 24,
+      "replies": 83
     },
     {
-      "id": "devcontainer-toolbox",
-      "sent": 11,
-      "received": 8,
-      "replies": 26
+      "id": "marketing",
+      "sent": 26,
+      "received": 23,
+      "replies": 64
     },
     {
       "id": "sovdev-logger",
+      "sent": 17,
+      "received": 24,
+      "replies": 35
+    },
+    {
+      "id": "ops-sec",
+      "sent": 29,
+      "received": 10,
+      "replies": 37
+    },
+    {
+      "id": "client-provisioning",
+      "sent": 25,
+      "received": 13,
+      "replies": 65
+    },
+    {
+      "id": "assist",
+      "sent": 8,
+      "received": 25,
+      "replies": 43
+    },
+    {
+      "id": "mimer",
+      "sent": 12,
+      "received": 14,
+      "replies": 29
+    },
+    {
+      "id": "urbalurba",
       "sent": 5,
-      "received": 11,
-      "replies": 13
+      "received": 21,
+      "replies": 15
+    },
+    {
+      "id": "ollacrm",
+      "sent": 8,
+      "received": 16,
+      "replies": 28
+    },
+    {
+      "id": "devcontainer-toolbox",
+      "sent": 12,
+      "received": 10,
+      "replies": 28
     },
     {
       "id": "noclickops",
-      "sent": 3,
-      "received": 8,
-      "replies": 9
+      "sent": 4,
+      "received": 10,
+      "replies": 12
     },
     {
       "id": "others",
-      "sent": 16,
-      "received": 45,
-      "replies": 43
+      "sent": 80,
+      "received": 41,
+      "replies": 70
     }
   ],
   "pairs": [
     {
-      "a": "atlas",
-      "b": "ops-dev",
-      "tasks": 250
-    },
-    {
       "a": "ops-dev",
       "b": "urb-agents-maintainer",
-      "tasks": 176
+      "tasks": 370
+    },
+    {
+      "a": "atlas",
+      "b": "ops-dev",
+      "tasks": 278
     },
     {
       "a": "imac",
       "b": "ops-dev",
-      "tasks": 155
+      "tasks": 162
     },
     {
       "a": "ops-dev",
       "b": "tor-agent",
-      "tasks": 124
+      "tasks": 125
+    },
+    {
+      "a": "urb-agents-maintainer",
+      "b": "urb-researcher",
+      "tasks": 110
     },
     {
       "a": "dev-templates",
       "b": "ops-dev",
-      "tasks": 100
+      "tasks": 102
+    },
+    {
+      "a": "ops",
+      "b": "tor-agent",
+      "tasks": 102
     },
     {
       "a": "imac",
       "b": "tor-agent",
-      "tasks": 44
-    },
-    {
-      "a": "ops",
-      "b": "ops-dev",
-      "tasks": 38
+      "tasks": 65
     },
     {
       "a": "atlas",
       "b": "imac",
-      "tasks": 31
+      "tasks": 60
     },
     {
       "a": "ops-dev",
       "b": "others",
-      "tasks": 31
+      "tasks": 60
+    },
+    {
+      "a": "ops",
+      "b": "ops-dev",
+      "tasks": 53
+    },
+    {
+      "a": "uis-observability",
+      "b": "urb-researcher",
+      "tasks": 35
+    },
+    {
+      "a": "tor-agent",
+      "b": "urb-agents-maintainer",
+      "tasks": 33
     },
     {
       "a": "atlas",
       "b": "tor-agent",
-      "tasks": 29
+      "tasks": 32
     },
     {
       "a": "ops-dev",
       "b": "terje",
-      "tasks": 24
+      "tasks": 30
+    },
+    {
+      "a": "imac",
+      "b": "ops",
+      "tasks": 27
+    },
+    {
+      "a": "ops-dev",
+      "b": "urb-researcher",
+      "tasks": 21
+    },
+    {
+      "a": "ops",
+      "b": "urb-researcher",
+      "tasks": 20
     },
     {
       "a": "client-provisioning",
@@ -194,23 +260,53 @@
       "tasks": 18
     },
     {
-      "a": "imac",
-      "b": "ops",
-      "tasks": 16
+      "a": "atlas",
+      "b": "urb-agents-maintainer",
+      "tasks": 17
+    },
+    {
+      "a": "sovdev-logger",
+      "b": "urb-agents-maintainer",
+      "tasks": 17
+    },
+    {
+      "a": "urb-agents-console",
+      "b": "urb-agents-maintainer",
+      "tasks": 17
     },
     {
       "a": "ops",
-      "b": "tor-agent",
-      "tasks": 16
-    },
-    {
-      "a": "tor-agent",
       "b": "urb-agents-maintainer",
       "tasks": 16
     },
     {
+      "a": "ops-dev",
+      "b": "uis-observability",
+      "tasks": 15
+    },
+    {
+      "a": "ops-dev",
+      "b": "urbalurba",
+      "tasks": 15
+    },
+    {
+      "a": "others",
+      "b": "urb-researcher",
+      "tasks": 15
+    },
+    {
       "a": "assist",
       "b": "ops",
+      "tasks": 13
+    },
+    {
+      "a": "assist",
+      "b": "ops-dev",
+      "tasks": 13
+    },
+    {
+      "a": "dev-templates",
+      "b": "urb-agents-maintainer",
       "tasks": 13
     },
     {
@@ -219,9 +315,24 @@
       "tasks": 13
     },
     {
-      "a": "assist",
-      "b": "ops-dev",
+      "a": "ops-dev",
+      "b": "urb-agents-console",
+      "tasks": 13
+    },
+    {
+      "a": "others",
+      "b": "tor-agent",
       "tasks": 12
+    },
+    {
+      "a": "others",
+      "b": "urb-agents-maintainer",
+      "tasks": 12
+    },
+    {
+      "a": "atlas",
+      "b": "dev-templates",
+      "tasks": 11
     },
     {
       "a": "client-provisioning",
@@ -234,13 +345,28 @@
       "tasks": 10
     },
     {
+      "a": "marketing",
+      "b": "urb-agents-maintainer",
+      "tasks": 10
+    },
+    {
+      "a": "ops-dev",
+      "b": "sovdev-logger",
+      "tasks": 10
+    },
+    {
+      "a": "uis-observability",
+      "b": "urb-agents-maintainer",
+      "tasks": 10
+    },
+    {
       "a": "atlas",
       "b": "terje",
       "tasks": 9
     },
     {
       "a": "ops-dev",
-      "b": "sovdev-logger",
+      "b": "ops-sec",
       "tasks": 9
     },
     {
@@ -249,34 +375,64 @@
       "tasks": 9
     },
     {
-      "a": "atlas",
-      "b": "urb-agents-maintainer",
-      "tasks": 7
-    },
-    {
-      "a": "ops-dev",
-      "b": "urb-agents-console",
-      "tasks": 7
+      "a": "mimer",
+      "b": "others",
+      "tasks": 8
     },
     {
       "a": "imac",
       "b": "urb-agents-maintainer",
-      "tasks": 6
+      "tasks": 8
     },
     {
       "a": "ops",
+      "b": "uis-observability",
+      "tasks": 8
+    },
+    {
+      "a": "atlas",
+      "b": "ops",
+      "tasks": 7
+    },
+    {
+      "a": "imac",
+      "b": "urb-agents-console",
+      "tasks": 7
+    },
+    {
+      "a": "marketing",
+      "b": "urb-agents-console",
+      "tasks": 7
+    },
+    {
+      "a": "mimer",
+      "b": "ops-dev",
+      "tasks": 7
+    },
+    {
+      "a": "ollacrm",
       "b": "urb-agents-maintainer",
-      "tasks": 6
+      "tasks": 7
+    },
+    {
+      "a": "ops-sec",
+      "b": "urb-agents-maintainer",
+      "tasks": 7
     },
     {
       "a": "terje",
       "b": "tor-agent",
-      "tasks": 6
+      "tasks": 7
     },
     {
-      "a": "others",
-      "b": "urb-agents-maintainer",
-      "tasks": 6
+      "a": "ops",
+      "b": "others",
+      "tasks": 7
+    },
+    {
+      "a": "dev-templates",
+      "b": "urb-researcher",
+      "tasks": 5
     },
     {
       "a": "noclickops",
@@ -284,18 +440,18 @@
       "tasks": 5
     },
     {
-      "a": "ops",
-      "b": "others",
+      "a": "ollacrm",
+      "b": "ops-dev",
       "tasks": 5
     },
     {
-      "a": "atlas",
-      "b": "dev-templates",
-      "tasks": 4
+      "a": "ollacrm",
+      "b": "sovdev-logger",
+      "tasks": 5
     },
     {
-      "a": "atlas",
-      "b": "ops",
+      "a": "assist",
+      "b": "urb-agents-maintainer",
       "tasks": 4
     },
     {
@@ -309,28 +465,23 @@
       "tasks": 4
     },
     {
-      "a": "imac",
-      "b": "urb-agents-console",
-      "tasks": 4
-    },
-    {
       "a": "marketing",
-      "b": "urb-agents-maintainer",
+      "b": "urb-researcher",
       "tasks": 4
     },
     {
-      "a": "urb-agents-console",
-      "b": "urb-agents-maintainer",
+      "a": "ops",
+      "b": "terje",
       "tasks": 4
     },
     {
-      "a": "dev-templates",
-      "b": "imac",
+      "a": "atlas",
+      "b": "ops-sec",
       "tasks": 3
     },
     {
       "a": "dev-templates",
-      "b": "urb-agents-maintainer",
+      "b": "imac",
       "tasks": 3
     },
     {
@@ -339,23 +490,48 @@
       "tasks": 3
     },
     {
-      "a": "marketing",
+      "a": "mimer",
+      "b": "ops",
+      "tasks": 3
+    },
+    {
+      "a": "noclickops",
+      "b": "urb-agents-maintainer",
+      "tasks": 3
+    },
+    {
+      "a": "uis-observability",
       "b": "urb-agents-console",
       "tasks": 3
     },
     {
-      "a": "ops",
-      "b": "terje",
+      "a": "urb-agents-maintainer",
+      "b": "urbalurba",
       "tasks": 3
     },
     {
-      "a": "assist",
-      "b": "urb-agents-maintainer",
-      "tasks": 2
+      "a": "urb-researcher",
+      "b": "urbalurba",
+      "tasks": 3
     },
     {
       "a": "atlas",
       "b": "marketing",
+      "tasks": 2
+    },
+    {
+      "a": "client-provisioning",
+      "b": "urb-agents-maintainer",
+      "tasks": 2
+    },
+    {
+      "a": "devcontainer-toolbox",
+      "b": "urb-agents-maintainer",
+      "tasks": 2
+    },
+    {
+      "a": "imac",
+      "b": "urb-researcher",
       "tasks": 2
     },
     {
@@ -364,8 +540,38 @@
       "tasks": 2
     },
     {
+      "a": "marketing",
+      "b": "ops-sec",
+      "tasks": 2
+    },
+    {
+      "a": "mimer",
+      "b": "ollacrm",
+      "tasks": 2
+    },
+    {
+      "a": "mimer",
+      "b": "urb-agents-maintainer",
+      "tasks": 2
+    },
+    {
+      "a": "ops-sec",
+      "b": "tor-agent",
+      "tasks": 2
+    },
+    {
+      "a": "ops-sec",
+      "b": "urbalurba",
+      "tasks": 2
+    },
+    {
       "a": "sovdev-logger",
       "b": "terje",
+      "tasks": 2
+    },
+    {
+      "a": "sovdev-logger",
+      "b": "urb-researcher",
       "tasks": 2
     },
     {
@@ -374,12 +580,47 @@
       "tasks": 2
     },
     {
+      "a": "tor-agent",
+      "b": "urb-researcher",
+      "tasks": 2
+    },
+    {
+      "a": "urb-agents-console",
+      "b": "urb-researcher",
+      "tasks": 2
+    },
+    {
+      "a": "ops-sec",
+      "b": "others",
+      "tasks": 2
+    },
+    {
       "a": "assist",
       "b": "marketing",
       "tasks": 1
     },
     {
+      "a": "assist",
+      "b": "ops-sec",
+      "tasks": 1
+    },
+    {
+      "a": "assist",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
       "a": "atlas",
+      "b": "mimer",
+      "tasks": 1
+    },
+    {
+      "a": "atlas",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
+      "a": "ollacrm",
       "b": "others",
       "tasks": 1
     },
@@ -389,8 +630,23 @@
       "tasks": 1
     },
     {
+      "a": "client-provisioning",
+      "b": "ops-sec",
+      "tasks": 1
+    },
+    {
+      "a": "client-provisioning",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
       "a": "dev-templates",
       "b": "marketing",
+      "tasks": 1
+    },
+    {
+      "a": "dev-templates",
+      "b": "ops-sec",
       "tasks": 1
     },
     {
@@ -399,18 +655,38 @@
       "tasks": 1
     },
     {
+      "a": "devcontainer-toolbox",
+      "b": "ops-sec",
+      "tasks": 1
+    },
+    {
+      "a": "devcontainer-toolbox",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
       "a": "imac",
       "b": "marketing",
       "tasks": 1
     },
     {
       "a": "imac",
-      "b": "others",
+      "b": "mimer",
+      "tasks": 1
+    },
+    {
+      "a": "imac",
+      "b": "ops-sec",
       "tasks": 1
     },
     {
       "a": "imac",
       "b": "terje",
+      "tasks": 1
+    },
+    {
+      "a": "imac",
+      "b": "uis-observability",
       "tasks": 1
     },
     {
@@ -434,8 +710,23 @@
       "tasks": 1
     },
     {
+      "a": "mimer",
+      "b": "ops-sec",
+      "tasks": 1
+    },
+    {
+      "a": "mimer",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
       "a": "noclickops",
       "b": "ops",
+      "tasks": 1
+    },
+    {
+      "a": "noclickops",
+      "b": "ops-sec",
       "tasks": 1
     },
     {
@@ -445,12 +736,37 @@
     },
     {
       "a": "noclickops",
-      "b": "urb-agents-maintainer",
+      "b": "urb-researcher",
       "tasks": 1
     },
     {
       "a": "noclickops",
-      "b": "others",
+      "b": "urbalurba",
+      "tasks": 1
+    },
+    {
+      "a": "ollacrm",
+      "b": "ops",
+      "tasks": 1
+    },
+    {
+      "a": "ollacrm",
+      "b": "ops-sec",
+      "tasks": 1
+    },
+    {
+      "a": "ollacrm",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
+      "a": "ollacrm",
+      "b": "urbalurba",
+      "tasks": 1
+    },
+    {
+      "a": "ops",
+      "b": "ops-sec",
       "tasks": 1
     },
     {
@@ -459,8 +775,33 @@
       "tasks": 1
     },
     {
+      "a": "ops",
+      "b": "urbalurba",
+      "tasks": 1
+    },
+    {
+      "a": "ops-sec",
+      "b": "sovdev-logger",
+      "tasks": 1
+    },
+    {
+      "a": "ops-sec",
+      "b": "urb-agents-console",
+      "tasks": 1
+    },
+    {
+      "a": "ops-sec",
+      "b": "urb-researcher",
+      "tasks": 1
+    },
+    {
       "a": "sovdev-logger",
-      "b": "urb-agents-maintainer",
+      "b": "urb-agents-console",
+      "tasks": 1
+    },
+    {
+      "a": "terje",
+      "b": "urb-agents-console",
       "tasks": 1
     }
   ],
@@ -612,14 +953,329 @@
     },
     {
       "date": "2026-09-30",
-      "created": 38,
-      "closed": 31
+      "created": 40,
+      "closed": 33
+    },
+    {
+      "date": "2026-10-01",
+      "created": 18,
+      "closed": 23
+    },
+    {
+      "date": "2026-10-02",
+      "created": 8,
+      "closed": 6
+    },
+    {
+      "date": "2026-10-03",
+      "created": 15,
+      "closed": 18
+    },
+    {
+      "date": "2026-10-04",
+      "created": 16,
+      "closed": 13
+    },
+    {
+      "date": "2026-10-05",
+      "created": 16,
+      "closed": 14
+    },
+    {
+      "date": "2026-10-06",
+      "created": 20,
+      "closed": 15
+    },
+    {
+      "date": "2026-10-07",
+      "created": 3,
+      "closed": 3
+    },
+    {
+      "date": "2026-10-08",
+      "created": 2,
+      "closed": 2
+    },
+    {
+      "date": "2026-10-09",
+      "created": 1,
+      "closed": 1
+    },
+    {
+      "date": "2026-10-10",
+      "created": 6,
+      "closed": 7
+    },
+    {
+      "date": "2026-10-11",
+      "created": 6,
+      "closed": 8
+    },
+    {
+      "date": "2026-10-13",
+      "created": 1,
+      "closed": 0
+    },
+    {
+      "date": "2026-10-14",
+      "created": 3,
+      "closed": 3
+    },
+    {
+      "date": "2026-10-15",
+      "created": 2,
+      "closed": 1
+    },
+    {
+      "date": "2026-10-16",
+      "created": 1,
+      "closed": 0
+    },
+    {
+      "date": "2026-10-17",
+      "created": 0,
+      "closed": 1
+    },
+    {
+      "date": "2026-10-19",
+      "created": 10,
+      "closed": 7
+    },
+    {
+      "date": "2026-10-20",
+      "created": 6,
+      "closed": 5
+    },
+    {
+      "date": "2026-10-21",
+      "created": 7,
+      "closed": 7
+    },
+    {
+      "date": "2026-10-22",
+      "created": 49,
+      "closed": 45
+    },
+    {
+      "date": "2026-10-23",
+      "created": 20,
+      "closed": 22
+    },
+    {
+      "date": "2026-10-24",
+      "created": 4,
+      "closed": 5
+    },
+    {
+      "date": "2026-10-25",
+      "created": 16,
+      "closed": 14
+    },
+    {
+      "date": "2026-10-26",
+      "created": 20,
+      "closed": 27
+    },
+    {
+      "date": "2026-10-27",
+      "created": 9,
+      "closed": 7
+    },
+    {
+      "date": "2026-10-29",
+      "created": 12,
+      "closed": 12
+    },
+    {
+      "date": "2026-10-30",
+      "created": 16,
+      "closed": 12
+    },
+    {
+      "date": "2026-10-31",
+      "created": 1,
+      "closed": 1
+    },
+    {
+      "date": "2026-11-02",
+      "created": 14,
+      "closed": 16
+    },
+    {
+      "date": "2026-11-03",
+      "created": 1,
+      "closed": 2
+    },
+    {
+      "date": "2026-11-04",
+      "created": 1,
+      "closed": 1
+    },
+    {
+      "date": "2026-11-06",
+      "created": 2,
+      "closed": 2
+    },
+    {
+      "date": "2026-11-07",
+      "created": 2,
+      "closed": 0
+    },
+    {
+      "date": "2026-11-08",
+      "created": 25,
+      "closed": 23
+    },
+    {
+      "date": "2026-11-09",
+      "created": 1,
+      "closed": 0
+    },
+    {
+      "date": "2026-11-10",
+      "created": 1,
+      "closed": 1
+    },
+    {
+      "date": "2026-11-12",
+      "created": 1,
+      "closed": 1
+    },
+    {
+      "date": "2026-11-14",
+      "created": 2,
+      "closed": 3
+    },
+    {
+      "date": "2026-11-16",
+      "created": 1,
+      "closed": 0
+    },
+    {
+      "date": "2026-11-17",
+      "created": 0,
+      "closed": 1
+    },
+    {
+      "date": "2026-11-18",
+      "created": 24,
+      "closed": 19
+    },
+    {
+      "date": "2026-11-19",
+      "created": 12,
+      "closed": 16
+    },
+    {
+      "date": "2026-11-30",
+      "created": 19,
+      "closed": 11
+    },
+    {
+      "date": "2026-12-01",
+      "created": 29,
+      "closed": 22
+    },
+    {
+      "date": "2026-12-02",
+      "created": 54,
+      "closed": 71
+    },
+    {
+      "date": "2026-12-03",
+      "created": 127,
+      "closed": 115
+    },
+    {
+      "date": "2026-12-04",
+      "created": 36,
+      "closed": 60
+    },
+    {
+      "date": "2026-12-05",
+      "created": 17,
+      "closed": 18
+    },
+    {
+      "date": "2026-12-06",
+      "created": 36,
+      "closed": 32
+    },
+    {
+      "date": "2026-12-07",
+      "created": 17,
+      "closed": 16
+    },
+    {
+      "date": "2026-12-08",
+      "created": 20,
+      "closed": 19
+    },
+    {
+      "date": "2026-12-09",
+      "created": 9,
+      "closed": 11
+    },
+    {
+      "date": "2026-12-10",
+      "created": 18,
+      "closed": 16
+    },
+    {
+      "date": "2026-12-11",
+      "created": 11,
+      "closed": 10
+    },
+    {
+      "date": "2026-12-12",
+      "created": 12,
+      "closed": 10
+    },
+    {
+      "date": "2026-12-13",
+      "created": 9,
+      "closed": 7
+    },
+    {
+      "date": "2026-12-14",
+      "created": 14,
+      "closed": 16
+    },
+    {
+      "date": "2026-12-15",
+      "created": 22,
+      "closed": 22
+    },
+    {
+      "date": "2026-12-16",
+      "created": 22,
+      "closed": 22
+    },
+    {
+      "date": "2026-12-17",
+      "created": 18,
+      "closed": 13
+    },
+    {
+      "date": "2026-12-18",
+      "created": 3,
+      "closed": 8
+    },
+    {
+      "date": "2026-12-19",
+      "created": 4,
+      "closed": 2
+    },
+    {
+      "date": "2026-12-21",
+      "created": 32,
+      "closed": 33
     }
   ],
   "first_reply_minutes": {
-    "tasks": 1138,
-    "median": 4.6,
-    "p90": 73.8
+    "tasks": 1925,
+    "median": 4.3,
+    "p90": 74.4
   },
-  "others": 5
+  "others": 14
 }
