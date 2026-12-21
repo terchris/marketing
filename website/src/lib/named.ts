@@ -6,9 +6,10 @@
 // busy in the window (ops-dev's suggestion, #1598). Every other id is folded into "others". Named:
 // the six characters, the agents behind the public tools, the rest of the agents with a page of
 // their own (#1622), urb-agents-maintainer, this agent, and terje — by his decision: "use my name"
-// (#1663). Not `urbalurba`: despite the name it is not the agent behind UIS (that is tor-agent) but
-// a private platform, which Terje left off the public pages on 2026-09-28. Adding an id here
-// publishes it on the next build and the next console refresh: that is a decision, not a tidy-up.
+// (#1663). Adding an id here publishes it on the next build and the next console refresh: that is
+// a decision, not a tidy-up. `urbalurba` (a private platform, not the agent behind UIS — that's
+// tor-agent) was off this list from 2026-09-28; back on, with four more real production agents the
+// console's "others" node was hiding, per Terje via #2792/#2800, 2026-12-21.
 export const OTHERS = "others";
 // Ids whose PAIR data — who they work with, and the counts — is never published, even though the
 // agent itself is named and its own totals (sent/received/replies) are shown. ops-sec asked for
@@ -22,4 +23,5 @@ export const NAMED: ReadonlySet<string> = new Set([
   "client-provisioning", "devcontainer-toolbox", "sovdev-logger",
   "assist", "noclickops", "urb-agents-console", "ops-sec",
   "urb-agents-maintainer", "marketing", "terje",
+  "urb-researcher", "uis-observability", "ollacrm", "urbalurba", "mimer",
 ]);
