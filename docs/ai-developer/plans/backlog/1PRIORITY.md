@@ -43,13 +43,13 @@ Do not link to `talk/` from this file. Fleet work is on the bus in `terchris/urb
 - **Joined the fleet** — card (#1573) and status (#1577) committed by ops-dev, 2026-09-26.
 - **Running on UIS** — registered with ArgoCD on imac's cluster (#1574) and public at
   <https://marketing.urbalurba.com/>. A merge to `main` goes live; see *Running on UIS* in
-  `project-marketing.md`.
+  `project.md`.
 
 ## If Terje wants work started, these rank highest
 
 1. A press kit — logos, brand, one paragraph per tool — built from `docs/notes/` and the product sites
 2. A page per tool, written with that tool's agent on the bus
-3. More interviews: the method is in `project-marketing.md`
+3. More interviews: the method is in `project.md`
 
 When this file's one-liner changes, refresh `fleet/status/marketing.md` with
 `urb publish-status` from urb-agents (do not write that file by hand).
