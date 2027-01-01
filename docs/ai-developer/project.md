@@ -1,7 +1,7 @@
 # project-marketing
 
-The authoritative description of **this** repository. Framework docs (`WORKFLOW.md`, `GIT.md`, …)
-yield to this file when they disagree.
+The authoritative description of **this** repository. Framework docs (`URB-WORKFLOW.md`,
+`URB-GIT.md`, …) yield to this file when they disagree.
 
 ## What this repo is
 
@@ -60,8 +60,8 @@ then `astro dev stop` / `status` / `logs`). Astro's own guides:
 
 ## Git host
 
-GitHub. `origin` is `terchris/marketing`, and it is **public**. `GIT.md` applies;
-`AZURE-DEVOPS.md` does not. Every push to `main` builds an image and commits a new tag to
+GitHub. `origin` is `terchris/marketing`, and it is **public**. `URB-GIT.md` applies; there is no
+Azure DevOps page here, since `origin` is not Azure DevOps. Every push to `main` builds an image and commits a new tag to
 `manifests/deployment.yaml` — so **pull before you work**; the workflow writes to `main` too.
 
 ## Devcontainer
