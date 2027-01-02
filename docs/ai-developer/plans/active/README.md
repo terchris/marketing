@@ -14,4 +14,4 @@ When nothing is in progress, say so on this page (do not leave the folder empty 
 file — Docusaurus needs a doc). Point at [`../backlog/1PRIORITY.md`](../backlog/1PRIORITY.md)
 for what would be next.
 
-INVESTIGATE files never live here — see [PLANS.md](../../PLANS.md).
+INVESTIGATE files never live here — see [URB-PLANS.md](../../URB-PLANS.md).
