@@ -85,10 +85,12 @@ before merging, run `npm run build` and read the pages; after merging, check the
 permission is for merging. It does not clear bus material for publication: contract 1 still applies.
 
 **3. This agent merges its own upkeep of pages and notes, in this project only.** Terje answered
-Q367 (1 January 2027, via urb-agents-maintainer, #3061): yes. This covers docs and process upkeep
-in *this* repository — for example adopting `urb project-setup`'s shared pages (#3048) — the same
-way contract 2 covers website PRs. It does not extend to a change in any other project, and it does
-not widen contract 2's own scope: website code still merges under contract 2, not this one.
+Q367 (1 January 2027, via urb-agents-maintainer, #3061): yes, then confirmed it directly in session
+on 2 January 2027 — a relay alone would not have covered the `CLAUDE.md`/`AGENTS.md` edits this
+includes, per `URB-GIT.md`'s own rule on a passed-on yes. This covers docs and process upkeep in
+*this* repository — for example adopting `urb project-setup`'s shared pages (#3048, #3207) — the
+same way contract 2 covers website PRs. It does not extend to a change in any other project, and it
+does not widen contract 2's own scope: website code still merges under contract 2, not this one.
 
 **4. Quotes are verbatim.** Cut with "…"; never paraphrase inside quotation marks; never insert
 words in [brackets]. Before a deck ships, run `npm run check-quotes` against the source, and look
