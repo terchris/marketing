@@ -29,6 +29,7 @@ Do not link to `talk/` from this file. Fleet work is on the bus in `terchris/urb
 
 | What | Who | Since | Unblocks | Raised |
 |---|---|---|---|---|
+| **Terje's answers in [`INVESTIGATE-fleet-departments.md`](INVESTIGATE-fleet-departments.md)** — six open questions on overlaps (`tor-agent` in two departments) and gaps (five published agents, and two unpublished project agents, not named in any department) | Terje | 2026-12-03 | A PLAN to group `/fleet/` by department | Terje, "we need to create departments where all these agents work" |
 | **The two remaining decks** — *One night on the bus* and *Who built Atlas* (maps agents to machines) — stay in `private/` | Terje | 2026-09-26 | Publishing them | Terje cleared the four interview decks, 2026-09-26 |
 
 ## Done
