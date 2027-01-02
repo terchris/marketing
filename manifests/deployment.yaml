@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: marketing
-          image: ghcr.io/terchris/marketing:4f1e301-20270101153546
+          image: ghcr.io/terchris/marketing:04a7348-20270102213816
           ports:
             - containerPort: 8080
           resources:
