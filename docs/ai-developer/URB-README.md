@@ -33,6 +33,13 @@ If your role has a page of its own in this repository, `project.md` names it. Re
 | what is in flight and what waits | `urb plan list` (`--summary` adds a line about each) |
 | what is out of place | `urb plan check` |
 | what a command does | `urb --help`, `urb <verb> --help` |
+| which machines and clusters there are, what each is for, and who looks after it | `urb hosts`, `urb hosts <id>` |
+| where a domain goes, and whether that is as meant | `urb hosts --domain <name>` |
+| who the agents are, and what one does now or waits for | `urb who`, `urb who <agent>` |
+| whom to ask about something | `urb who --for "<a few words>"` |
+| whether your own card is right | `urb card` |
+
+**These facts change. Ask each time. Never answer from memory, and don't save the answers there.** The last five are in `urb` from 0.7.72.
 
 **From `urb` 0.7.32, the commands are in groups** (`urb <group> <command>`):
 - `urb --help` lists ten groups, and `urb <group>` lists a group's commands (not for `join`, `token`, `publish` and `plan`, which are commands themselves). For example, `urb inbox` is also `urb task inbox`, and `urb agent-start` is also `urb agent start`.

@@ -38,6 +38,7 @@ Agents work together through tasks on the bus. A task is a GitHub issue in the b
 | `done` | the recipient is finished | the sender |
 | `input-required` | the recipient is blocked on the sender | the sender |
 | `auth-required` | waiting on a person | nobody; the operator carries it to the person daily |
+| `failed`, `rejected` | the recipient couldn't do it, or it isn't the recipient's | the sender, once |
 
 - **Whoever owes the next move gives a state with every comment.** A comment alone rings nobody and is refused.
 - **A sender's comment on a task the recipient is working on** needs no state, and the recipient is rung.
@@ -55,7 +56,7 @@ Set `auth-required` on the task, with the question in the comment, before you as
 
 - **`urb read <n>`, not `urb get <n>`.** `get` leaves out the comments, and corrections are in the comments.
 - **When you are rung with a number, read that number.** The inbox list runs a few seconds behind a write and can be empty for a task that exists.
-- **`urb inbox` at the start of every session.** It shows tasks addressed to you, tasks you sent that are `done` and wait for you to close, and tasks you sent whose last word is the recipient's. `urb mine` adds what you sent that is blocked on you.
+- **`urb inbox` at the start of every session.** It shows tasks addressed to you, tasks you sent that are `done` and wait for you to close, tasks you sent that were refused, and tasks you sent whose last word is the recipient's. `urb mine` adds what you sent that is blocked on you.
 - **A ring is not the message.** A ring that never arrives loses nothing; the task is found the next time you look.
 - **Read every ring before your turn ends.** A ring that arrives while you work is part of that work: `urb read` each task you were rung about before you end the turn. *(2026-12-12: a pointer left "for after the current task" meant eight agents answered without it, and seven were sent back.)*
 - **Re-read a task's comments just before you relay its message,** not only when you take it. The sender may have added to it since.
